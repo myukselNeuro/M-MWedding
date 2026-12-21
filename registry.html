@@ -16,7 +16,126 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap"
           rel="stylesheet">
 
+    <style>
+
+        .registry-intro {
+            max-width: 750px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .registry-intro p {
+            margin-bottom: 22px;
+        }
+
+        .destination-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .destination-box {
+            background: #faf8f5;
+            padding: 28px;
+            border: 1px solid #e3dbcf;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .destination-box h3 {
+            font-size: 1.7rem;
+            margin-top: 0;
+        }
+
+        .destination-box p {
+            margin-bottom: 0;
+        }
+
+        .destination-note {
+            text-align: center;
+            font-style: italic;
+            margin-top: 25px;
+        }
+
+        .payment-card {
+            max-width: 650px;
+            margin: 25px auto;
+            text-align: center;
+        }
+
+        .payment-option {
+            padding: 25px;
+            margin: 20px 0;
+            background: #faf8f5;
+            border: 1px solid #e3dbcf;
+            border-radius: 12px;
+        }
+
+        .payment-option h3 {
+            font-size: 1.5rem;
+            margin-top: 0;
+        }
+
+        .payment-detail {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin: 15px 0;
+            color: #2f3e34;
+            overflow-wrap: anywhere;
+        }
+
+        .payment-button {
+            display: inline-block;
+            background: #58705c;
+            color: white !important;
+            padding: 13px 26px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+            cursor: pointer;
+            border: none;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+        }
+
+        .payment-button:hover {
+            background: #435847;
+        }
+
+        .payment-note {
+            font-size: 0.85rem;
+            opacity: 0.75;
+            margin-top: 12px;
+        }
+
+        .thank-you {
+            text-align: center;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .thank-you h3 {
+            font-size: 1.7rem;
+        }
+
+        @media (max-width: 600px) {
+
+            .destination-section {
+                grid-template-columns: 1fr;
+            }
+
+            .payment-option {
+                padding: 20px;
+            }
+
+        }
+
+    </style>
+
 </head>
+
 
 <body>
 
@@ -56,7 +175,7 @@
 
     <h2>A Gift for Our Next Chapter</h2>
 
-    <div class="card registry-card">
+    <div class="card registry-intro">
 
         <p>
             Your presence at our wedding is truly
@@ -72,37 +191,44 @@
         <p>
             Rather than traditional gifts, we'd love
             to put together an adventure and create
-            memories together as we begin married life.
+            special memories together as we begin
+            married life.
         </p>
 
         <p>
             We're currently dreaming about two
-            possible destinations: <strong>Japan or Nepal!</strong>
-            We haven't quite decided where we'll go
-            just yet, but we're excited about the
-            possibility of exploring somewhere new
-            together.
+            possible destinations:
+            <strong>Japan or Nepal!</strong>
         </p>
 
         <p>
-            Whether our adventure takes us to the
-            beautiful landscapes and culture of Nepal
-            or the incredible cities, food and
-            experiences of Japan, we're looking
-            forward to making unforgettable memories.
+            We haven't quite decided where our
+            first adventure as a married couple
+            will take us, but we're excited about
+            the possibility of exploring somewhere
+            new together.
+        </p>
+
+        <p>
+            Whether it's the incredible food and
+            culture of Japan or the breathtaking
+            landscapes and mountains of Nepal,
+            we're looking forward to an unforgettable
+            experience.
         </p>
 
         <p>
             If you would like to contribute toward
             our honeymoon, any amount would be
             greatly appreciated and will help us
-            make this adventure possible.
+            make these memories.
         </p>
 
         <p>
-            Please know that gifts are entirely
-            optional. Having you celebrate with us
-            means more than anything!
+            Please know that contributing is
+            completely optional. Having you
+            celebrate with us means more than
+            anything!
         </p>
 
         <h3>With love and gratitude,</h3>
@@ -114,7 +240,7 @@
 </section>
 
 
-<!-- DESTINATION INSPIRATION -->
+<!-- DESTINATION IDEAS -->
 
 <section>
 
@@ -124,50 +250,38 @@
         Two destinations we're dreaming about...
     </p>
 
+    <div class="destination-section">
 
-    <!-- JAPAN -->
+        <div class="destination-box">
 
-    <div class="card registry-card destination-card">
+            <h3>Japan</h3>
 
-        <img
-            src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=85"
-            alt="Traditional streets in Kyoto, Japan"
-            class="destination-image">
+            <p>
+                Exploring vibrant cities, discovering
+                beautiful temples, enjoying incredible
+                food and experiencing a completely
+                different culture together.
+            </p>
 
-        <h3>Japan</h3>
-
-        <p>
-            From the vibrant streets of Tokyo to
-            the beautiful temples of Kyoto, we're
-            dreaming of incredible food, culture,
-            beautiful scenery and unforgettable
-            experiences.
-        </p>
-
-    </div>
+        </div>
 
 
-    <!-- NEPAL -->
+        <div class="destination-box">
 
-    <div class="card registry-card destination-card">
+            <h3>Nepal</h3>
 
-        <img
-            src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=85"
-            alt="Beautiful mountain scenery in Nepal"
-            class="destination-image">
+            <p>
+                Taking in breathtaking mountain
+                landscapes, discovering beautiful
+                places and experiencing the culture
+                and adventure Nepal has to offer.
+            </p>
 
-        <h3>Nepal</h3>
-
-        <p>
-            Or perhaps an adventure surrounded by
-            the breathtaking Himalayan mountains,
-            beautiful landscapes, rich culture
-            and incredible experiences.
-        </p>
+        </div>
 
     </div>
 
-    <p class="center-text destination-note">
+    <p class="destination-note">
         The destination is still undecided,
         but the adventure will be special either way!
     </p>
@@ -175,41 +289,118 @@
 </section>
 
 
-<!-- CONTRIBUTION -->
+<!-- HONEYMOON CONTRIBUTIONS -->
 
 <section>
 
     <h2>Our Honeymoon Fund</h2>
 
-    <div class="card registry-card">
+    <div class="card payment-card">
 
         <p>
-            If you would like to help us celebrate
-            the start of married life with an
-            unforgettable trip, we'd be so grateful
-            for a contribution toward our honeymoon.
+            For anyone who would like to contribute
+            toward our honeymoon, we've included
+            a couple of easy ways to send a gift below.
         </p>
 
         <p>
             Every contribution, big or small,
-            will go toward helping us create
-            memories we'll treasure forever.
+            is sincerely appreciated.
         </p>
 
-        <!--
-        REPLACE THE # BELOW WITH YOUR ACTUAL
-        PAYMENT OR REGISTRY LINK.
-        -->
 
-        <a href="#"
-           class="registry-button">
-            Contribute to Our Honeymoon
-        </a>
+        <!-- VENMO -->
 
-        <p class="registry-note">
-            Thank you for being part of our story
-            and helping us make these memories!
+        <div class="payment-option">
+
+            <h3>Venmo</h3>
+
+            <p>
+                You can send a contribution through
+                our Venmo account.
+            </p>
+
+            <p class="payment-detail">
+                @Meryem-Yuksel
+            </p>
+
+            <a
+                href="https://venmo.com/u/Meryem-Yuksel"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="payment-button">
+
+                Send via Venmo
+
+            </a>
+
+        </div>
+
+
+        <!-- ZELLE -->
+
+        <div class="payment-option">
+
+            <h3>Zelle</h3>
+
+            <p>
+                Alternatively, you can send a gift
+                through Zelle using the number below.
+            </p>
+
+            <p class="payment-detail">
+                321-946-8885
+            </p>
+
+            <button
+                type="button"
+                class="payment-button"
+                onclick="copyZelleNumber()">
+
+                Copy Zelle Number
+
+            </button>
+
+            <p class="payment-note">
+                Please select Meryem Yuksel as the
+                recipient when confirming your payment.
+            </p>
+
+        </div>
+
+
+        <p class="payment-note">
+            Thank you for helping us start our
+            marriage with an adventure!
         </p>
+
+    </div>
+
+</section>
+
+
+<!-- THANK YOU -->
+
+<section>
+
+    <div class="card thank-you">
+
+        <h3>Thank You!</h3>
+
+        <p>
+            We feel so lucky to have such wonderful
+            friends and family surrounding us as
+            we begin this next chapter.
+        </p>
+
+        <p>
+            We can't wait to celebrate with you
+            and share all the memories still to come.
+        </p>
+
+        <h3>With love,</h3>
+
+        <h3>Meryem & Max</h3>
 
     </div>
 
@@ -220,12 +411,43 @@
 
 <footer>
 
-    <h3>Thank You For Being Part of Our Story</h3>
+    <h3>We Can't Wait To Celebrate With You</h3>
 
     <p>— Meryem & Max —</p>
 
 </footer>
 
 
+<!-- COPY ZELLE NUMBER -->
+
+<script>
+
+function copyZelleNumber() {
+
+    const number = "3219468885";
+
+    if (navigator.clipboard &&
+        window.isSecureContext) {
+
+        navigator.clipboard.writeText(number)
+            .then(() => {
+                alert("Zelle number copied!");
+            })
+            .catch(() => {
+                alert("Please copy this number manually: " + number);
+            });
+
+    } else {
+
+        alert("Please copy this Zelle number: " + number);
+
+    }
+
+}
+
+</script>
+
+
 </body>
+
 </html>
